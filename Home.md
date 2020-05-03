@@ -1,0 +1,12 @@
+##Serviço web para auxílio à escolha de fundos de investimento para investidores inexperientes## 
+
+A taxa de juros no Brasil vem caído sistematicamente e a já alcançou 4,25%, que é o menor patamar desde seu início histórico em 1996. Com isso, os rendimentos de investimentos usuais da população brasileira, como poupança e renda fixa foram muito prejudicados e devem ter rendimentos reais negativos, perdendo para a inflação. Nesse cenário já está ocorrendo grande migração de recursos para investimentos de mais alto risco, como fundos diversos (multimercados, imobiliários, ações). Contudo, de maneira geral, o "poupador" médio brasileiro não tem conhecimento para definir quais serão os melhores investimentos e muitas vezes faz escolhas inapropriadas.
+
+O objetivo principal deste projeto de extensão é o de desenvolver e de disponibilizar gratuitamente um serviço web que ajude pessoas que tem investido em opções tradicionais de baixo risco e que não tem muito conhecimento financeiro a escolherem de modo facilitado e instruído outros investimentos, especificamente fundos de investimento. Bancos, corretoras e influenciadores já apresentam carteiras recomendadas e também recomendam diferentes fundos de investimento. Cabe ao investidor leigo "apenas" compor sua carteira com alguns daqueles fundos recomendados. Contudo, isso não é tarefa fácil se for feita adequadamente, pois muitas informações precisam ser analisadas, e elas não estão disponíveis ao investido final, que costuma olhar exclusivamente para a rentabilidade dos fundos recomendados.
+
+Nesta fase do projeto o sistema a ser desenvolvido buscará dados sobre os fundos diretamente na CVM através de um
+web crawler, extrairá as informações pertinentes e calculará inicialmente três importantes indicadores, que ficarão disponíveis: o índice sharpe, o índice beta e o índice de correlação entre fundos. Futuramente serão calculados riscos conjuntos da carteira e a otimização da carteira, encontrando a fronteira de Paretto da mesma. Esse serviço web poderá ser acessado via API de programação ou por um sistema web, e será fornecido gratuitamente. O serviço será divulgado aos influenciadores no YouTube e para as principais corretoras, para que o forneça aos seus clientes.
+
+Numa economia conturbada como a nossa, melhores escolhas de investimentos que resultem em rentabilidade
+consideravelmente maior que os investimentos básicos (principalmente num cenário de baixa taxa de juros) pode ter
+impacto considerável na qualidade de vida daquele que investe suas economias
